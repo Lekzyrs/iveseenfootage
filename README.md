@@ -1,12 +1,14 @@
 # i've seen footage
 
 builds a short montage from a folder of photos and an audio track, in the style of the
-death grips - i've seen footage video
+[death grips - i've seen footage video](https://youtu.be/sticXkHxZC4?si=jq2ksGjmYS6ImEO-)
 
 ## requirements
 
 - ffmpeg and ffprobe on path (tested with ffmpeg 8.1)
 - python 3.9+ (tested with 3.14), standard library only, no pip packages
+- photos only. video sources are not supported.
+- stay noided
 - see footage
 
 ## usage
@@ -46,12 +48,3 @@ five stages in `clipgen/`:
    photo is processed once.
 4. `assemble` - numbered sequence of frame symlinks, almost no disk use.
 5. `render` - one ffmpeg pass: frames at 24 fps plus the audio segment to h.264/aac.
-
-`cache/`, `frames/` and `out/` are gitignored. the cache is reused between runs, so
-re-rendering with a different segment or order is fast.
-
-## notes
-
-- photos only. video sources are not supported.
-- the input photos and the audio track are gitignored; add your own before running.
-- stay noided
