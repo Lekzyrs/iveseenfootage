@@ -1,0 +1,20 @@
+# Generated artifacts
+cache/
+frames/
+out/
+
+# Input assets (personal photos / copyrighted audio)
+images/
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
