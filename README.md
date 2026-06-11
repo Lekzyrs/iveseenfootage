@@ -7,6 +7,7 @@ death grips - i've seen footage video
 
 - ffmpeg and ffprobe on path (tested with ffmpeg 8.1)
 - python 3.9+ (tested with 3.14), standard library only, no pip packages
+- see footage
 
 ## usage
 
@@ -53,3 +54,4 @@ re-rendering with a different segment or order is fast.
 
 - photos only. video sources are not supported.
 - the input photos and the audio track are gitignored; add your own before running.
+- stay noided
