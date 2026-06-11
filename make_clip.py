@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from clipgen import assemble, prepare, probe, render, schedule
 
 IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff")
-DEFAULT_AUDIO = "06. Death Grips - I've Seen Footage (Explicit).mp3"
+DEFAULT_AUDIO = "Death Grips - I've Seen Footage.mp3"
 
 
 def parse_size(value: str):
