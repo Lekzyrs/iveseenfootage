@@ -14,7 +14,6 @@ builds a short montage from a folder of photos and an audio track, in the style 
 ## usage
 
 ```
-cd /Users/lekzyrs/Documents/iveseenfootage
 python3 make_clip.py
 ```
 
